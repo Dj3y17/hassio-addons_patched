@@ -19,6 +19,9 @@ configuration:
   TYDOM_ALARM_NIGHT_ZONE:
     name: Zone nuit pour l'alarme du Tydom
     description: Zone nuit pour l'alarme du Tydom (optionnel)
+  TYDOM_GATE_MODE:
+    name: Mode du portail
+    description: "switch : interrupteur (portail à impulsion / contact sec). cover : volet de type portail (comportement d'origine de tydom2mqtt)"
   MQTT_HOST:
     name: Adresse du serveur MQTT
     description: Adresse du serveur MQTT (optionnel, localhost par défaut)

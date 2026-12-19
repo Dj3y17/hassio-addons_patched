@@ -19,6 +19,9 @@ configuration:
   TYDOM_ALARM_NIGHT_ZONE:
     name: Tydom alarm night zone
     description: Tydom night home zone (optional)
+  TYDOM_GATE_MODE:
+    name: Gate mode
+    description: "switch: toggle switch (pulse / dry contact gate). cover: cover with gate device class (original tydom2mqtt behaviour)"
   MQTT_HOST:
     name: Mqtt host
     description: Mqtt host (optional, localhost by default)
