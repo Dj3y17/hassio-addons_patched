@@ -3,7 +3,7 @@
 ########## GENERAL SETTINGS ######################################################################################################
 name: tydom2mqtt
 image: ghcr.io/dj3y17/tydom2mqtt_patched
-version: feat-gate-mode
+version: sha-f302071
 slug: tydom2mqtt
 description: Deltadore Tydom to MQTT Bridge
 arch:
