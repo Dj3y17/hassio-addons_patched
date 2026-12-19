@@ -3,7 +3,7 @@
 ########## GENERAL SETTINGS ######################################################################################################
 name: tydom2mqtt
 image: ghcr.io/dj3y17/tydom2mqtt_patched
-version: sha-467571e
+version: 3.7.0
 slug: tydom2mqtt
 description: Deltadore Tydom to MQTT Bridge
 arch:
